@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/estilo2.css">
+    <title>Turismo La Vega, Cundinamarca</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sitios">Sitios Turísticos</a></li>
+            <li><a href="#restaurantes">Restaurantes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div>
+            <h1>Descubre La Vega, Cundinamarca</h1>
+            <p>Un paraíso natural a solo dos horas de Bogotá</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <section id="sitios">
+            <h2>Explora Nuestros Destinos</h2>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="aventura">Aventura</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="restaurante">Restaurantes</button>
+            </div>
+
+            <div class="cards-container">
+                <!-- Lugares Turísticos -->
+                <div class="card" data-category="aventura">
+                    <img src="/api/placeholder/400/300" alt="Laguna El Tabacal">
+                    <div class="card-content">
+                        <h3 class="card-title">Laguna El Tabacal</h3>
+                        <p class="card-description">Hermosa laguna rodeada de naturaleza, ideal para caminatas ecológicas y avistamiento de aves. Cuenta con senderos señalizados y áreas de descanso.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Video</a>
+                            <a href="#" class="card-btn">Más Info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="aventura">
+                    <img src="/api/placeholder/400/300" alt="Cascadas de La Vega">
+                    <div class="card-content">
+                        <h3 class="card-title">Cascadas Naturales</h3>
+                        <p class="card-description">Serie de hermosas cascadas naturales donde podrás realizar senderismo, fotografía y disfrutar de baños refrescantes en sus aguas cristalinas.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Video</a>
+                            <a href="#" class="card-btn">Más Info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="cultural">
+                    <img src="/api/placeholder/400/300" alt="Plaza Principal">
+                    <div class="card-content">
+                        <h3 class="card-title">Plaza Principal</h3>
+                        <p class="card-description">Centro histórico y cultural del municipio. Aquí encontrarás la iglesia principal, edificios coloniales y la tradicional vida de pueblo.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Video</a>
+                            <a href="#" class="card-btn">Más Info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurantes -->
+                <div class="card" data-category="restaurante">
+                    <img src="/api/placeholder/400/300" alt="Restaurante El Rancho">
+                    <div class="card-content">
+                        <h3 class="card-title">El Rancho de La Vega</h3>
+                        <p class="card-description">Restaurante típico con lo mejor de la gastronomía cundinamarquesa. Especialidad en ajiaco, trucha y postres tradicionales.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Menú</a>
+                            <a href="#" class="card-btn">Reservar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="restaurante">
+                    <img src="/api/placeholder/400/300" alt="Cafe del Pueblo">
+                    <div class="card-content">
+                        <h3 class="card-title">Café del Pueblo</h3>
+                        <p class="card-description">Cafetería y restaurante con vista a las montañas. Famoso por sus desayunos típicos y café de la región.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Menú</a>
+                            <a href="#" class="card-btn">Reservar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="cultural">
+                    <img src="/api/placeholder/400/300" alt="Museo Local">
+                    <div class="card-content">
+                        <h3 class="card-title">Museo de La Vega</h3>
+                        <p class="card-description">Conoce la historia y cultura de La Vega a través de exhibiciones interactivas y colecciones locales.</p>
+                        <div class="card-links">
+                            <a href="#" class="card-btn">Ver Video</a>
+                            <a href="#" class="card-btn">Más Info</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Turismo La Vega, Cundinamarca. Todos los derechos reservados.</p>
+    </footer>
+
+   <script src="/script.js"></script>
+</body>
+</html>

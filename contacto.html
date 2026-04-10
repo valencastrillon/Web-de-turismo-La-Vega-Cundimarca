@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/estilo2.css">
+    <title>Contacto - Turismo La Vega</title>
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#sitios">Sitios Turísticos</a></li>
+            <li><a href="index.html#restaurantes">Restaurantes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="contact-header">
+            <h1>Contacto</h1>
+            <p>¿Tienes preguntas? ¡Estamos aquí para ayudarte!</p>
+        </div>
+
+        <div class="contact-info">
+            <h3>Información de Contacto</h3>
+            <p>📍 Dirección: Plaza Principal, La Vega, Cundinamarca</p>
+            <p>📞 Teléfono: (601) 123-4567</p>
+            <p>✉️ Email: info@turismoslavega.com</p>
+            <p>⏰ Horario: Lunes a Domingo de 8:00 AM a 6:00 PM</p>
+        </div>
+
+        <div class="contact-form">
+            <h3>Envíanos un mensaje</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    <span class="error" id="nombreError">El nombre es requerido</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error" id="emailError">Email inválido</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto</label>
+                    <input type="text" id="asunto" name="asunto" required>
+                    <span class="error" id="asuntoError">El asunto es requerido</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    <span class="error" id="mensajeError">El mensaje es requerido</span>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </div>
+
+        <div class="social-links">
+            <a href="#" title="Facebook">📱</a>
+            <a href="#" title="Twitter">📷</a>
+            <a href="#" title="Instagram">📨</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Turismo La Vega, Cundinamarca. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="./scrip2.js"></script>
+</body>
+</html>
